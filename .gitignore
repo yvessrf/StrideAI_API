@@ -1,0 +1,18 @@
+# Ambientes virtuais e pacotes
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Configurações locais e chaves privadas (CRUCIAL)
+.env
+.env.local
+
+# Docker locais (se houver dados persistidos localmente fora do volume nomeado)
+.db_data/
+
+# IDEs
+.idea/
+.vscode/
+.DS_Store
